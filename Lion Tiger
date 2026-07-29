@@ -1,0 +1,21 @@
+animal1 = "Penguin"
+age1 = 15
+habitat1 = "Antarctica"
+adaptation1 = "Thick feathers to keep warm"
+
+animal2 = "Camel"
+age2 = 20
+habitat2 = "Desert"
+adaptation2 = "Hump stores fat for survival"
+
+print("Animal 1 :", animal1)
+print("Age :", age1)
+print("Habitat :", habitat1)
+print("Adaptation :", adaptation1)
+
+print()
+
+print("Animal 2 :", animal2)
+print("Age :", age2)
+print("Habitat :", habitat2)
+print("Adaptation :", adaptation2)
